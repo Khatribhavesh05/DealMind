@@ -1,0 +1,42 @@
+Sales Call — June 17, 2024
+Participants: Jordan Ellis (Account Executive, TechFlow Inc.) | Sarah Chen (Director of Operations, MidWest Manufacturing Co.) | Michael Torres (CFO, MidWest Manufacturing Co.)
+
+Jordan: Michael, Sarah — thanks for making this work on short notice. Michael, I know Sarah sent you the one-pager. Happy to walk through it or jump straight to questions, whatever's more useful.
+
+Michael: Let's do questions. I've read it twice. The ROI math is straightforward, but I want to pressure-test a few assumptions before I'm comfortable signing off on anything.
+
+Jordan: Absolutely, go for it.
+
+Michael: First — the $65 an hour for analyst time. Where's that coming from? Because when I look at what we actually pay those two analysts, fully burdened it's closer to $58.
+
+Jordan: That's fair. You know your numbers better than I do. At $58, the monthly labor recapture is still north of $3,700, so the math still works strongly in your favor, but I'd rather we use your actual figure.
+
+Michael: Okay. Second question — the one-pager says "typical implementation is two to four weeks." That's a wide range. What determines where you land in that range?
+
+Jordan: Mostly data complexity on the ERP side and how much custom mapping your team needs. SAP Business One is well-mapped for us, so I'd realistically estimate three weeks for your setup, not four. But I want to be honest — I'd rather set three and deliver in three than promise two and slip.
+
+Michael: That's reasonable. Sarah, does three weeks work given your Q3 reporting cycle?
+
+Sarah: We'd need to start before August for it to clear our September close. That's doable if we move in the next few weeks.
+
+Michael: Okay. My other concern is less about the numbers and more about security. You're talking about pulling data directly from SAP — that's our production system. What does your security posture look like? Who has access to our data once it's in your platform?
+
+Jordan: Great question and I'd expect nothing less from a CFO. We're SOC 2 Type II certified — I can get you the audit report. Data in transit is TLS 1.3, at rest it's AES-256. Your data is logically isolated, meaning no cross-tenant access. I'll send you our standard security questionnaire response document, but if your IT team has specific questions beyond that, I'm happy to set up a technical call.
+
+Michael: Send the document. We're not a large company so I don't have a dedicated IT security function, but I want to look it over myself before I approve anything.
+
+Sarah: Michael, the reference call Jordan mentioned — they're connecting us with Tri-State Industries, they're a similar manufacturer running the same setup. I think that would address a lot of what we're both wondering about.
+
+Michael: That would help. Jordan, one more thing — is the $2,400 the floor, or is there room to move?
+
+Jordan: I'll be transparent with you. We don't have a lot of room, but for an annual contract signed before July 31, I can go to $2,100. That's the lowest I can go without going back to my manager.
+
+Michael: $2,100 is on the edge of what I can approve without a formal procurement review. If Sarah's comfortable and the security document looks clean, I'd be willing to proceed at that number. But I want the reference call first.
+
+Jordan: Done. I'll set it up for the week of July 1. Sarah, I'll coordinate with you on timing.
+
+Sarah: Works for me. Michael, does that address your main concerns for now?
+
+Michael: Mostly. Jordan, get me that security document this week and we'll talk after the reference call.
+
+Jordan: You'll have it by tomorrow afternoon. Thank you both — this was really productive.

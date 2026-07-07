@@ -1,0 +1,70 @@
+Sales Call — July 15, 2024
+Participants: Priya Sharma (Account Executive, TechFlow Inc.) | Dr. Marcus Webb (Chief Operations Officer, Riverside Health Systems)
+
+Priya: Marcus, I thought we were adding Dr. Huang to this call?
+
+Marcus: Yeah, about that — she had a conflict come up this morning. An unplanned meeting with the board liaison. I'm sorry, Priya, I should have messaged you earlier. I only found out an hour ago.
+
+Priya: No worries. Is she still planning to be involved?
+
+Marcus: Absolutely, yes. She wants to do a proper demo session with you — not just a check-in call. She said she needs to see it working to feel confident signing off. I'm trying to get something scheduled for the week of July 22.
+
+Priya: I can make myself available any time that week. Is she typically easier in the mornings or afternoons?
+
+Marcus: Mornings. She tends to have her schedule fall apart after two o'clock.
+
+Priya: I'll hold my mornings. You'll confirm once you have a time?
+
+Marcus: I'll get back to you by Wednesday. I'm sorry this keeps slipping.
+
+Priya: I appreciate you saying that. Let me check in on the other pieces while we have time. Kevin's security review — where does that stand?
+
+Marcus: He finished. He sent me a sign-off memo last week actually. I meant to loop you in — things got hectic. He's approved the vendor from an IT security standpoint.
+
+Priya: That's good news. What about the BAA?
+
+Marcus: Legal is close. There's one more exchange on the indemnification language. Their concern is around whether the carve-out language is narrow enough in a healthcare context. I think they'll land on something.
+
+Priya: Do you have a sense of timeline on that?
+
+Marcus: A week, maybe two. It's hard to predict with legal.
+
+Priya: Understood. Marcus, I want to be honest with you about where I'm sitting. We've been in conversation since mid-May. We've cleared the IT security review, we're close on the BAA, and the product hasn't changed — if anything we've added a couple of features since we first talked. But every time we're close to the next step, something comes up. I'm not saying that's your fault — a lot of it is legitimate process — but I want to understand your level of commitment so I can calibrate on my end.
+
+Marcus: I hear you. And I understand why you're asking. Honestly... the urgency isn't quite what it was in May. The compliance team found a way to limp through the Q2 and Q3 reporting cycles. It's not good — the workaround is fragile and it's still three days of manual work every cycle — but it's not on fire.
+
+Priya: Is there a scenario where this doesn't happen?
+
+Marcus: I don't think so. I genuinely believe this is the right solution. But I also have to be honest that there's a conversation happening right now about our digital literacy training program. The funding for that got revived last week — board is interested in it. And it's drawing from some of the same operational budget pool.
+
+Priya: Can you tell me more about that?
+
+Marcus: We have about $4,500 a month in discretionary operational tech budget. Your solution at $3,500 a month is most of that. The training initiative is a one-time cost, but it's a big one — around $80,000 upfront. There's a proposal on the table to fund it over six months out of operating budget, which would eat into the same pool.
+
+Priya: Is that a decision that's been made?
+
+Marcus: No. It's still being discussed. Patricia is actually pushing for it, which is part of why she wants to be involved in this decision too — she's weighing priorities.
+
+Priya: So Dr. Huang's involvement isn't just about compliance reporting — she's also thinking about overall budget allocation?
+
+Marcus: ...Yes. I probably should have framed it that way earlier. I apologize.
+
+Priya: No, I appreciate you being candid now. Marcus, what would it take to get a decision one way or the other in the next two weeks?
+
+Marcus: Get on Patricia's calendar. If she sees the demo and she's convinced it's the right priority, she'll back it. If she doesn't, then I'd have to fight for it and I'm not sure I have the political capital to win that fight right now.
+
+Priya: So the Patricia meeting on July 22 is effectively the decision meeting.
+
+Marcus: Essentially, yes.
+
+Priya: Okay. Then let's make sure we nail it. I'll prepare the strongest demo I can — outcome-focused, compliance-specific, with the Lakewood Regional case study front and center. What does Patricia care most about: cost savings, compliance risk reduction, or board-level reporting quality?
+
+Marcus: Board-level reporting quality and compliance risk. She's not as focused on the operational efficiency side — that's more my concern.
+
+Priya: I'll reframe the demo accordingly. Marcus — I want to say this respectfully — if the July 22 meeting doesn't happen, I think we need to have a different conversation about whether the timing is right for this.
+
+Marcus: I know. And I think July 22 will happen. I'll do everything I can.
+
+Priya: I'll hold those mornings. Please confirm by Wednesday.
+
+Marcus: Wednesday. I promise.

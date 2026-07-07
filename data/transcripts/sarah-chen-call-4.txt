@@ -1,0 +1,54 @@
+Sales Call — July 11, 2024
+Participants: Jordan Ellis (Account Executive, TechFlow Inc.) | Sarah Chen (Director of Operations, MidWest Manufacturing Co.) | Linda Park (VP of Operations, MidWest Manufacturing Co.)
+
+Jordan: Sarah, good to — oh, I see we have someone else joining today.
+
+Sarah: Jordan, this is Linda Park, our VP of Operations. She's my direct boss and she wanted to sit in now that things are moving toward a decision. Linda, this is Jordan from TechFlow.
+
+Linda: Hi Jordan. Sorry to drop in unannounced — Sarah mentioned this call was happening and I figured it was better to hear it directly rather than through a summary. I hope that's okay.
+
+Jordan: Absolutely, Linda. Happy to have you here. To bring you up to speed: we've been talking to Sarah for about a month, had a call with Michael Torres two weeks ago, and we're at the stage of confirming implementation logistics before moving to contract.
+
+Linda: Good. I've read Sarah's notes. A few things I want to understand better. First — when your team does the SAP integration, what does that actually require from our IT people? Because our IT team is already pretty stretched on the ERP version upgrade we're running right now.
+
+Jordan: Great question. For a standard SAP Business One integration, we need two to three hours from one IT contact for initial credential setup and a sandbox environment, and then maybe four to five hours spread over the implementation period for testing and sign-off. So under eight hours total, and it doesn't have to be consecutive.
+
+Linda: Eight hours I can work with. That's manageable even with the ERP project. Sarah, did you check whether David's team can absorb that?
+
+Sarah: I flagged it with David last week. He said August is tight but he can carve out the time if we schedule it in advance, not last minute.
+
+Linda: Okay. Jordan, the reference call Sarah mentioned — with the manufacturing company?
+
+Jordan: Tri-State Industries, yes. That happened June 26th. I can send you a summary, but the short version is they've been live for fourteen months on the same SAP B1 integration with no outages.
+
+Linda: How similar are they to us in terms of size?
+
+Jordan: They run three facilities, similar production volume. Actually quite close to your footprint.
+
+Linda: Okay. Now — Michael mentioned he's given conditional approval at $2,100 a month. Is that the number we're working with?
+
+Jordan: That's the number I gave Michael as our best price on an annual contract. Yes.
+
+Linda: And what does the contract term look like? I want to make sure we're not locked into something punitive if it doesn't work out.
+
+Jordan: Annual contract with a 60-day written termination clause after the first six months. So you're not stuck forever, but we do need the first six months to protect the implementation investment on our side.
+
+Linda: That's reasonable. Sarah, legal needs to review before we sign anything. Can we get a draft contract sent over?
+
+Jordan: I can have it to you by Friday. Are there specific areas your legal team will focus on?
+
+Sarah: Probably data ownership, the SLA language, and liability provisions. They're not heavy on redlines usually, but they want to see it.
+
+Linda: Jordan, one more thing — if implementation starts August 5th and something goes sideways, what's the fallback? I don't want to be in a situation where we've dismantled our existing process and the new thing isn't working in time for Q4.
+
+Jordan: The contract includes an implementation SLA. If we miss the go-live date through fault on our side, we extend the contract by the number of days we slipped at no charge. Sarah would keep her existing Zapier setup running in parallel until go-live anyway, so there's no hard cutover until we confirm everything's stable.
+
+Linda: That's sensible. Sarah, I'm not blocking this, I just wanted to hear it for myself. If legal comes back clean, I'll tell Michael to move forward.
+
+Sarah: That's helpful, Linda. Thank you. Jordan, contract by Friday?
+
+Jordan: Friday without fail. Legal should have it before the weekend. I'll copy both of you.
+
+Linda: Good. Nice to meet you, Jordan.
+
+Jordan: You as well, Linda. Sarah, I'll reach out with the draft Friday morning.

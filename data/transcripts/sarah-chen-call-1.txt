@@ -1,0 +1,40 @@
+Sales Call — June 12, 2024
+Participants: Jordan Ellis (Account Executive, TechFlow Inc.) | Sarah Chen (Director of Operations, MidWest Manufacturing Co.)
+
+Jordan: Sarah, thanks for making the time today. Last week you mentioned your team is drowning in manual reporting — I wanted to show you exactly how TechFlow automates that.
+
+Sarah: Right, yes. Our production reports take two analysts almost a full day every Monday. It's brutal, and by the time leadership has the numbers they're already a day old.
+
+Jordan: That's exactly the pain we fix. TechFlow pulls directly from your ERP and IoT sensors, generates the reports automatically, and has them in leadership's inbox by 6 AM. No analysts touching it.
+
+Sarah: I can see the value. Walk me through what integration with our inventory system looks like — we run SAP Business One.
+
+Jordan: SAP B1 is one of our standard connectors. Setup is about two days. After that, any data in SAP can feed your dashboards or trigger automated alerts.
+
+Sarah: Okay. So what does this cost?
+
+Jordan: For your team size and the feature set we've discussed, we'd be looking at $2,400 per month on an annual contract.
+
+Sarah: That's... higher than I expected. Honestly, Jordan, my approved budget for tools in this category is $1,800 a month. Anything above $2,000 I have to take to our CFO for sign-off. That's Michael Torres — he controls all technology spend above that threshold.
+
+Jordan: I understand. Is Michael involved in the day-to-day operational pain you're describing, or is this more of a numbers conversation for him?
+
+Sarah: It's mostly numbers for Michael. He'll want to see ROI — what we get versus what we already pay. We're currently on Zapier for some of this, which costs us $800 a month, but it keeps breaking on the SAP connection and we spend time fixing it.
+
+Jordan: So there's an $800 offset already. And the analyst time saved — do you have a rough hourly rate for those two analysts?
+
+Sarah: Fully loaded, they're around $65 an hour each. So eight hours every Monday, two of them — that's over $4,000 a month in labor we could recapture.
+
+Jordan: Exactly. So the net ROI case for Michael is: replace $800 in Zapier costs plus $4,000 in analyst time, for a net of $4,800 monthly savings against a $2,400 investment. That's 100% ROI in month one.
+
+Sarah: When you put it that way, it sounds compelling. But I still can't sign this without Michael's approval. I'm not going to commit to something and have it blow up on me internally.
+
+Jordan: Completely fair, and I respect that. What if we set up a 30-minute call — you, me, and Michael — early next week? I'll send over a one-page ROI summary before we meet so Michael can see the numbers before we're in the room.
+
+Sarah: That could work. Michael is usually free Tuesday mornings. Let me check with him and get back to you by end of day Friday.
+
+Jordan: Perfect. I'll send the ROI summary today so you have it ahead of Friday. And Sarah — if Michael comes back with a budget ceiling of $2,000, is there flexibility on our end to find a number that works?
+
+Sarah: I think if you can get close to $2,000, Michael would probably approve it. But I'd need him in the room before I can promise anything.
+
+Jordan: Understood. I'll be in touch with that ROI doc. Thanks again, Sarah.

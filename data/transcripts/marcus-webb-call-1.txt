@@ -1,0 +1,42 @@
+Sales Call — May 14, 2024
+Participants: Priya Sharma (Account Executive, TechFlow Inc.) | Dr. Marcus Webb (Chief Operations Officer, Riverside Health Systems)
+
+Priya: Marcus, thanks for carving out the time. I know COO schedules don't have a lot of slack.
+
+Marcus: Happy to. Honestly we've been trying to solve this problem for over a year and we keep not finding the right fit, so when your name came up from a colleague I figured it was worth thirty minutes.
+
+Priya: I appreciate that. Tell me about the problem — in your own words, not the version that's been sanitized for a vendor call.
+
+Marcus: Ha. Okay, the real version. We run three hospital facilities — Riverside Main, North Riverside Clinic, and the Eastside outpatient center. Every reporting period, my compliance team has to pull CMS data from three separate systems, manually reconcile them into one format, and then produce reports for about eleven different regulatory metrics. It takes four people three full days every reporting cycle. We're a lean team — those three days are painful. And twice last year we almost missed a filing deadline because the reconciliation ran long.
+
+Priya: When you say three separate systems, are they all Epic?
+
+Marcus: Main campus is Epic, yes. The North clinic is on Athena, and Eastside is still on an older Meditech build that we're eventually going to sunset. So it's not even apples and oranges — it's apples, oranges, and a third thing nobody can agree on.
+
+Priya: That's actually a harder version of the problem than most organizations face. Most of what we see is multi-facility Epic, which is complex enough. What you're describing is genuine heterogeneous source complexity. We've done it, but I want to be upfront — it's not trivial.
+
+Marcus: I appreciate that. I've had vendors tell me "no problem, we do this all the time" and then you get into implementation and suddenly it's a six-month project.
+
+Priya: Yeah, that happens. I'd rather undersell and overdeliver. Can I ask about compliance requirements specifically? Healthcare is obviously HIPAA-governed, but are there other compliance frameworks you're working under?
+
+Marcus: HIPAA is the baseline obviously. We also follow CMS Conditions of Participation standards and we're pursuing Joint Commission re-accreditation next year, which adds another layer of reporting. Any solution we bring in has to be HIPAA-compliant end to end, and I'd need a Business Associate Agreement in place before we even talk about a pilot.
+
+Priya: Completely standard for us. We have a BAA template, we're SOC 2 Type II certified — I can get you the audit report — and all data is stored in US-based data centers with no offshore access. HIPAA compliance is table stakes for our healthcare clients.
+
+Marcus: Good. What does pricing look like for our size?
+
+Priya: For three facilities with the complexity you're describing, I'd estimate somewhere around $3,200 to $3,800 per month on an annual contract. The range depends on which source systems we're integrating and the number of report templates. I'd want to scope it properly before giving you a firm number, but that's the realistic ballpark.
+
+Marcus: That's within our range. We've budgeted roughly $3,500 a month for this kind of tool in Q2, so we're in the right territory.
+
+Priya: Good. And I heard you say you'd love to be live by end of June — is that a hard deadline?
+
+Marcus: It's soft, but I'd feel much better being live before our Q3 reporting cycle starts in early July. If it slips to July 15, I can live with that, but I'd rather not.
+
+Priya: That's tight but potentially doable if we move quickly. I'd want to bring in Kevin from my implementation team to scope the Meditech piece before I promise anything on timing.
+
+Marcus: Sure. And I should tell you — I'm the decision-maker on this. I'll loop in Kevin O'Brien, our IT director, for the technical pieces, but if the implementation looks sound and the price is right, this is my call to make.
+
+Priya: Understood. Marcus, this sounds like a strong fit. Let's set up a follow-up with Kevin and your IT team next week to get into the technical specifics?
+
+Marcus: Works for me. I'm genuinely excited about this — it's exactly the kind of problem I've been hoping someone could solve.

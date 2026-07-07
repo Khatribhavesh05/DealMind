@@ -1,0 +1,68 @@
+Sales Call — June 25, 2024
+Participants: Priya Sharma (Account Executive, TechFlow Inc.) | Dr. Marcus Webb (Chief Operations Officer, Riverside Health Systems)
+
+Priya: Marcus, thanks for the update last week by email — I wanted to talk through a few things live. Kevin's review is still ongoing?
+
+Marcus: Almost done, apparently. He told me Friday he needs one more week. I've heard that before, but I think it's genuinely close this time. He ran through the Meditech HL7 integration questions with me and I could tell he'd actually read the architecture document.
+
+Priya: That's encouraging. What specifically is he still working through?
+
+Marcus: He wants to do a final check on the audit logging piece — how we'd access those logs if we needed to for a compliance review. He said it's more of a documentation thing than a technical concern.
+
+Priya: I can get him a one-pager on how customers access audit logs. That should close it.
+
+Marcus: Please do. Send it to him directly, he gave me permission to share his email.
+
+Priya: Done. So if Kevin wraps the week of July 1st — what's the next step internally? Is it straight to BAA execution?
+
+Marcus: That's what I thought, but there's actually something I need to tell you. Something shifted on our side.
+
+Priya: Okay.
+
+Marcus: Our CMO — Dr. Patricia Huang — has gotten involved. I didn't expect that. The way it happened is that she was reviewing the Q2 operational priorities list and saw this project listed as pending, and she asked me about it. And when I explained what we were doing, she said she wants to be involved in the decision because compliance reporting directly feeds what she presents to our board of directors.
+
+Priya: That's understandable. When can we connect with Dr. Huang?
+
+Marcus: That's the thing. She's at a conference this week and then she's taking two weeks off starting June 28th. So the earliest we could get on her calendar is the week of July 15.
+
+Priya: July 15th. Marcus, that pushes our timeline significantly. If we need Patricia's sign-off before we can execute the BAA and start implementation —
+
+Marcus: I know. Believe me, I'm frustrated too. I thought I was the decision-maker on this, and in terms of budget I am. But Patricia has raised the point that anything touching how we report to the board is technically under her purview. She's not wrong.
+
+Priya: Has Dr. Huang looked at anything yet? Does she have context on what we're proposing?
+
+Marcus: I gave her a one-page summary. She said it looked interesting but she wants to see outcome data — specifically, do we have data on other healthcare clients in terms of reduction in compliance reporting errors and time saved?
+
+Priya: We have two healthcare case studies — Lakewood Regional and Northside Community Health. Both show 60 to 70 percent reduction in manual reporting hours. I can get those to you today.
+
+Marcus: Send them. I'll make sure Patricia sees them before our call with her.
+
+Priya: Marcus — and I want to ask this respectfully — how firm is the Q3 budget allocation for this project? I know you mentioned $3,500 a month in Q2 budget earlier. Is that carrying over?
+
+Marcus: That's a good question and honestly I don't have a fully clean answer. The Q2 allocation is technically expiring at the end of June. I've requested Q3 budget but it hasn't been formally approved yet. That's a normal process — it should get approved — but it's not a rubber stamp.
+
+Priya: Is there any scenario where the budget gets reallocated to something else?
+
+Marcus: There's a staff training initiative that's been floating around — digital literacy training for our nursing staff. It's been deprioritized but it keeps coming up. I'd say there's a 20, maybe 25 percent chance it competes for some of the same dollars. I don't think it will, but I'd be misleading you if I said it was zero.
+
+Priya: I appreciate the honesty. What would it take to lock in the budget allocation before Q2 closes?
+
+Marcus: We'd need Patricia's sign-off on the project, which we can't get until July 15.
+
+Priya: Right. Okay. Marcus, let me ask a different question. If Patricia is positive on July 15 — everything else being equal — how quickly could you move from that conversation to contract signature?
+
+Marcus: If the review is done and the BAA is resolved? A week. Maybe less.
+
+Priya: What's the status on the BAA indemnification clause?
+
+Marcus: Legal is still going back and forth on that. It's been slower than I'd like. I think there's one more round of comments to exchange.
+
+Priya: I'll have our legal reach out to yours directly if that helps.
+
+Marcus: It might. Let me send you our legal contact's information.
+
+Priya: Great. So the plan is: Kevin finishes the week of July 1, I send the audit log one-pager, you share the case studies with Patricia, we meet with Patricia on July 15, and legal resolves the BAA in parallel. Does that capture it?
+
+Marcus: That's the plan. It's not the plan I wanted two months ago, but it's where we are.
+
+Priya: Understood. I'll keep moving on everything I can control on my end.

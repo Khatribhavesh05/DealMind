@@ -1,0 +1,50 @@
+Sales Call — July 22, 2024
+Participants: Jordan Ellis (Account Executive, TechFlow Inc.) | Sarah Chen (Director of Operations, MidWest Manufacturing Co.)
+
+Sarah: Jordan, I have good news and a small thing.
+
+Jordan: I'll take good news first.
+
+Sarah: Legal came back this morning. Minor redlines — two on the SLA language, one on the data processing agreement. Nothing that's a deal-breaker. I was actually kind of surprised, they usually take longer and find more to argue about.
+
+Jordan: I saw the redlines come in. Our legal already reviewed them this morning and we're accepting all three. I'll have the clean version back to you this afternoon.
+
+Sarah: That fast?
+
+Jordan: The SLA language they flagged is something we'd already updated in our template last month — their version is actually better than ours was. Happy to take it. The DPA change is standard, we've seen it before.
+
+Sarah: Okay, good. So the small thing — and it's genuinely small — Michael wants one clarification before he signs. The contract says "implementation commences within 10 business days of agreement execution." He wants to make sure that means you're starting work, not that we're going live in 10 days.
+
+Jordan: Correct, that language means our project manager reaches out to schedule the kickoff within 10 business days. Go-live is a separate milestone, and we're targeting September 16th based on the August 5th start. I can add a clarifying footnote to that clause if it helps.
+
+Sarah: Yes, please add that. It'll make Michael more comfortable and honestly it'll make me more comfortable too.
+
+Jordan: Done. I'll add it to the clean version I'm sending this afternoon. So — once that lands, is there anything else standing between us and signatures?
+
+Sarah: I don't think so. Linda's already said go. Michael's ready pending that clarification. I've been ready. It's been a longer process than I expected, but I think we got there.
+
+Jordan: If I can ask — what was the moment that moved Michael from skeptical to comfortable?
+
+Sarah: Honestly? The reference call. He called the Tri-State guy himself after the formal call we set up, without telling anyone. He mentioned it to me later. Whatever that conversation was, it closed something for him internally.
+
+Jordan: That's good to know. We'll keep leaning on that kind of reference for future deals.
+
+Sarah: Also — the security document helped. Michael's not a technical guy, but he reads carefully. The fact that everything was answered directly without hedging gave him confidence.
+
+Jordan: Can I ask about go-live timing? We're targeting September 16th, which is three and a half weeks before your October 15th inventory audit. Is that comfortable, or do you need more buffer?
+
+Sarah: Three weeks is fine. Honestly, the audit doesn't require the new system — it requires our data to be clean and accessible. The new system would just make it easier. So even if we slipped a week, it wouldn't be catastrophic.
+
+Jordan: Good to know. Though we're not planning to slip.
+
+Sarah: Famous last words. I've been in enough software implementations to not hold that against you in advance.
+
+Jordan: Fair. Okay — so the plan is: I send the clean contract this afternoon, you route it to Michael, and we're hoping for signatures by end of this week or early next week?
+
+Sarah: That's the plan. Michael usually moves quickly once he's decided. I'd expect it by Friday.
+
+Jordan: Perfect. Sarah, thank you for pushing this through. I know it took a few more steps than either of us expected, but I think it's going to be a good implementation.
+
+Sarah: I think so too. Send that contract.
+
+Jordan: On it. Talk soon.

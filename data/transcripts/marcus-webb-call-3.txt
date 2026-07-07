@@ -1,0 +1,58 @@
+Sales Call — June 5, 2024
+Participants: Priya Sharma (Account Executive, TechFlow Inc.) | Dr. Marcus Webb (Chief Operations Officer, Riverside Health Systems)
+
+Priya: Marcus, good to reconnect. Kevin mentioned he couldn't join today — how are things going on the review?
+
+Marcus: Still in progress, unfortunately. Kevin's team got pulled into an emergency last week — we had a network incident at the North clinic that wasn't major, but it took his attention for several days. The security review is still happening, just slower than we hoped.
+
+Priya: I'm sorry to hear that. Where are they in the process?
+
+Marcus: They've finished the initial questionnaire review and they're now looking at the SOC 2 report. Kevin said they had one question about the report — they need to see the actual Type II audit report, not just the certification letter. He said there's a difference and it matters for their internal sign-off.
+
+Priya: That's completely reasonable. The full audit report is under NDA — I can have it to Kevin today if you give me the go-ahead. It's a standard process.
+
+Marcus: Yes, please send it. I'll email Kevin to expect it.
+
+Priya: Done. What's the new estimate on timing for the review to complete?
+
+Marcus: Kevin thinks another week and a half. So we're looking at... June 19th or so before he signs off. And then we'd need to do the BAA before we could technically start anything.
+
+Priya: How is the BAA progressing on your legal side?
+
+Marcus: Right. So legal reviewed our copy of the BAA template you sent. They came back with questions about the indemnification clause — specifically around who bears liability if there's a breach that originates on your infrastructure side. They didn't reject the language, they just want clarification and potentially a modification.
+
+Priya: That's a common ask. I'll get our legal team's standard response to that clause over to you this week. It's language we've negotiated before.
+
+Marcus: Okay, good. I'll forward it to our counsel.
+
+Priya: Marcus, I want to do a quick timeline gut-check. If Kevin finishes June 19, and legal resolves the BAA by, say, June 24 — we're looking at starting implementation the last week of June at the very earliest. With the Meditech complexity, implementation itself is going to be eight to ten weeks. That puts go-live at late August or September.
+
+Marcus: I know. I've been doing the same math. I'm not happy about it, but I also don't want to rush Kevin's review and then have him come back to me six months from now saying we cut corners. That would be worse.
+
+Priya: That's the right call. I just want to make sure we're aligned on the realistic picture.
+
+Marcus: We are. I still think this is the right tool. It's just taking longer than I wanted.
+
+Priya: Can I ask — has anything changed in terms of internal urgency? When we first talked, you mentioned the July reporting cycle as a soft deadline. Is that pressure still there?
+
+Marcus: Honestly, yes and no. The compliance team adapted — they have a workaround for this cycle, it's not great but it's functional. So it's less acute than it was. But the underlying problem is still real and I still want to solve it. I just... I guess the urgency dropped a notch when the workaround worked.
+
+Priya: I appreciate you being honest about that. What would keep this moving on your end even without the acute deadline pressure?
+
+Marcus: Kevin finishing the review is the main thing. Once he gives the green light, I can move pretty quickly. And legal resolving the BAA.
+
+Priya: New requirement — you mentioned Kevin has a question about the SOC 2 report. Is there anything else that came up in the review that I should know about?
+
+Marcus: Actually, yes — Kevin raised something I hadn't anticipated. Our hospital system has an internal policy requiring that any clinical data vendor hold SOC 2 Type II specifically, not just be "SOC 2 compliant." You do have Type II, right?
+
+Priya: Yes, we do. That's what I've been sending you — the Type II certification letter. The full audit report is what Kevin is reviewing now.
+
+Marcus: Good. I just wanted to double-check because Kevin flagged it as a potential issue and I realized I hadn't confirmed it with you directly.
+
+Priya: You're confirmed. We're Type II. Kevin will see that in the full report.
+
+Marcus: Okay. I think we're on track, just slower than ideal. Let me get back to you once Kevin finishes — probably the week of June 17.
+
+Priya: Sounds good. I'll also follow up with legal's response on the indemnification language this week. Marcus, I appreciate your patience on this.
+
+Marcus: I appreciate yours. We're getting there.

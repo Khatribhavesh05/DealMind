@@ -1,0 +1,46 @@
+Sales Call — June 28, 2024
+Participants: Jordan Ellis (Account Executive, TechFlow Inc.) | Sarah Chen (Director of Operations, MidWest Manufacturing Co.)
+
+Sarah: Jordan, before we get into the update, I want to be upfront about something. We've been looking at another option in parallel. I should have mentioned it sooner, but I wanted to have a more complete picture before I brought it up.
+
+Jordan: I appreciate you telling me. Who are you looking at?
+
+Sarah: A company called FlowSync. Smaller than you, but they came in at $1,650 a month. They don't have the same feature depth, and honestly their interface looks a lot like Zapier which my team already knows, so there'd be less retraining.
+
+Jordan: That's a fair comparison to make. Can I ask — did they demo the SAP Business One connector specifically?
+
+Sarah: That's actually where it got complicated. They have a SAP integration, but apparently it's through a middleware layer, not a native connector. Their engineer on the call said they'd need about six to eight weeks of custom API work on top of the standard implementation, billed separately at their consulting rate. So the total first-year cost ends up being closer to ours.
+
+Jordan: And the ongoing reliability question — that middleware layer is another point of failure, which is what you're already dealing with in Zapier.
+
+Sarah: Yeah, that's what I was thinking. It's kind of the same problem with extra steps. But I wanted you to know it's on the table because Michael will ask.
+
+Jordan: Understood. I'll make sure we have that comparison documented clearly for him. Now — how did the reference call with Tri-State go on Wednesday?
+
+Sarah: Honestly, it went better than I expected. Their ops manager talked for like forty minutes without us prompting him. He said the SAP sync has been rock solid for fourteen months, zero downtime on the integration. That was the main thing Michael needed to hear.
+
+Jordan: Good. And the security questionnaire — did Michael have any follow-up questions?
+
+Sarah: He sent back two questions about data retention periods and audit log access. I forwarded them to you.
+
+Jordan: Right, I replied yesterday — did those land?
+
+Sarah: Let me check — yes, they're in my inbox. I'll forward them to Michael now. I think he's mostly satisfied on the security side.
+
+Jordan: Okay. Now the timeline question — I want to make sure we're aligned. You mentioned you need to be live before October 15th for the Q4 inventory audit. Working backward, if we target a September 16th go-live, we'd need to kick off implementation by August 5th. That's about five weeks from now.
+
+Sarah: Five weeks. That's tight but I think we can swing it. The holdup is that two of our IT contacts are on vacation the last week of July, which is exactly when you'd need them for the initial integration setup.
+
+Jordan: We've worked around that before. If we could get even one person available in the last week of July for an initial handoff call, I can have my implementation team do the bulk of the heavy lifting. We'd be protecting your people's vacation while still hitting the date.
+
+Sarah: That feels workable. Let me talk to IT and confirm who's around that week.
+
+Jordan: One more thing — you mentioned Michael's conditional number was $2,100. Has that conversation happened yet formally?
+
+Sarah: He said it to you on the call, right? I think that's his position. He hasn't put anything in writing, but I believe it's real.
+
+Jordan: Great. If we can clear the security questions and lock the timeline this week, I think we're in a good position. What would it take for you to tell me this is moving forward?
+
+Sarah: Honestly? If Michael looks at those security answers and the reference call summary and says he's comfortable, I think we go. I don't see a reason to keep waiting.
+
+Jordan: Then let's make sure Michael has everything he needs by end of this week. I'll follow up with you Friday.

@@ -1,0 +1,64 @@
+Sales Call — May 22, 2024
+Participants: Priya Sharma (Account Executive, TechFlow Inc.) | Dr. Marcus Webb (Chief Operations Officer, Riverside Health Systems) | Kevin O'Brien (IT Director, Riverside Health Systems)
+
+Priya: Marcus, Kevin — thanks for joining. Kevin, Marcus gave me a good overview of your environment last week. I'd love to hear your perspective on the technical side.
+
+Kevin: Sure. Before we get into anything else, I want to be clear about where I'm coming from. My job is to make sure we don't create a security or compliance liability by bringing in a vendor that hasn't thought carefully about the healthcare context. I'm not trying to block this — if it's the right tool, great — but I have a process.
+
+Marcus: Kevin's process is thorough. That's why I wanted him on this call early rather than late.
+
+Kevin: Okay. First question — where does patient data live in your system? Not in transit, not processed — where does it actually sit at rest?
+
+Priya: Data at rest is in AWS US-East and US-West regions only. No data ever leaves US soil. Encrypted with AES-256, keys managed in AWS KMS. I can get you the full infrastructure diagram — it's part of our standard security package.
+
+Kevin: Who has access to it? I've seen vendors where it turns out the offshore development team has production access.
+
+Priya: We have a strict least-privilege model. Production data access is limited to a small team of US-based engineers, all of whom have completed HIPAA training. We log every access event — there's a full audit trail available to customers on request. I'll include our access control policy in the security package.
+
+Kevin: Good. Epic integration — we're on Epic Interconnect with the Cogito analytics module. Have you done integrations with that specific setup before, not just generic Epic?
+
+Priya: Cogito, yes. We have two active customers running Cogito integrations. The API authentication approach is the same, but Cogito has some rate limiting on bulk report pulls that we've worked around by scheduling calls during off-peak windows. It's not a surprise for us.
+
+Kevin: Athena is the one I'm less worried about — their API is well-documented. Meditech is the question mark.
+
+Priya: Same for us, honestly. Meditech depends heavily on the version and configuration. What build are you on at Eastside?
+
+Kevin: Meditech 6.15. It's older. The API options are limited — we're mostly talking HL7 feeds.
+
+Priya: Okay, so HL7 at Eastside. We've done HL7 ingestion before, but it's a custom build per client. That's the piece that would add time and cost to the implementation — I want to be transparent about that.
+
+Kevin: How much time?
+
+Priya: Realistically, the Meditech piece adds three to four weeks to implementation on its own. So if we're talking end of June go-live, that's already off the table.
+
+Marcus: Kevin, can we eventually sunset Meditech if we go ahead with TechFlow? Would that simplify things?
+
+Kevin: We've been talking about sunsetting Meditech for two years. It won't happen before this implementation.
+
+Priya: That's fine. We can build the HL7 integration and document it so that when you do eventually migrate, the connection is easy to update. Kevin, separate from timing — is there a formal security review your team runs for new vendors?
+
+Kevin: Yes. It's a formal process — security questionnaire, architecture review, sometimes a vulnerability scan depending on the integration depth. For something touching patient data directly, I'd estimate three to four weeks.
+
+Marcus: Kevin, I asked you last week if we could get it down to two.
+
+Kevin: I said I'd try. I'm not sure I can promise that. It depends on my team's bandwidth — we've got the new firewall project running right now.
+
+Priya: I can provide all the documentation upfront to minimize back-and-forth — SOC 2 report, security questionnaire response, architecture diagram, access control policy, and a pre-filled version of most standard security questionnaires. That usually cuts the review time significantly.
+
+Kevin: That would help. Send it all over and I'll give you a more realistic timeline estimate after I've looked at it.
+
+Marcus: Kevin, what's your gut read so far?
+
+Kevin: Gut read is that they've thought about this more than most vendors. I'm not seeing red flags yet. I just need to do my due diligence.
+
+Marcus: Priya, if Kevin's review takes three weeks, we're looking at mid-June before we can even start implementation.
+
+Priya: Which puts a June 30 go-live effectively out of reach. Realistically we'd be talking July 15 to July 31 if we move cleanly through the review.
+
+Marcus: I was hoping to avoid that, but... Kevin, let's try for two weeks on your end. I'll clear some of the deck for your team if it helps.
+
+Kevin: I'll do my best. No promises.
+
+Priya: Kevin, I'll have the full security package in your inbox by end of day tomorrow. Marcus, let's plan a check-in call around June 5th to see where we are on the review?
+
+Marcus: That works. I'm still optimistic — I just want to make sure we're not over-promising on timing.
